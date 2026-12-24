@@ -1,9 +1,11 @@
-# RuamTerm
+# DevPlern
 
-Terminal สำหรับ Windows ที่รวม Command Prompt, PowerShell, Git Bash และ WSL ของทุกโปรเจกต์ไว้ในหน้าต่างเดียว
-A terminal for Windows that keeps the Command Prompt, PowerShell, Git Bash and WSL of all your projects in one window.
+**Code. Chill. Create.**
 
-**[ดาวน์โหลด / Download ruamterm.exe](https://github.com/nicecs15/ruamterm-releases/releases/latest/download/ruamterm.exe)** · [ทุกรุ่น / All versions](https://github.com/nicecs15/ruamterm-releases/releases)
+พื้นที่ทำงานของนักพัฒนาบน Windows ที่เริ่มจาก terminal รวม Command Prompt, PowerShell, Git Bash และ WSL ของทุกโปรเจกต์ไว้ในหน้าต่างเดียว
+A developer workspace for Windows that starts from the terminal and keeps the Command Prompt, PowerShell, Git Bash and WSL of all your projects in one window.
+
+**[ดาวน์โหลด / Download devplern.exe](https://github.com/nicecs15/devplern-releases/releases/latest/download/devplern.exe)** · [ทุกรุ่น / All versions](https://github.com/nicecs15/devplern-releases/releases)
 
 ## ไทย
 
@@ -13,12 +15,12 @@ A terminal for Windows that keeps the Command Prompt, PowerShell, Git Bash and W
 - หน้าจอภาษาไทยและอังกฤษ แสดงภาษาไทยใน terminal ได้ถูกต้อง
 - ไม่เก็บสถิติ ต่ออินเทอร์เน็ตเฉพาะตอนเช็กและดาวน์โหลดรุ่นใหม่จากหน้านี้ (ปิดได้)
 
-**วิธีใช้:** ดาวน์โหลด `ruamterm.exe` ไฟล์เดียว วางไว้ในโฟลเดอร์ที่ต้องการแล้วเปิด ไม่ต้องติดตั้ง ใช้ได้กับ Windows 10/11 64 บิต ที่มี WebView2 (Windows 11 มีมาให้แล้ว) เมื่อมีรุ่นใหม่ โปรแกรมจะแจ้งและอัปเดตให้ได้
+**วิธีใช้:** ดาวน์โหลด `devplern.exe` ไฟล์เดียว วางไว้ในโฟลเดอร์ที่ต้องการแล้วเปิด ไม่ต้องติดตั้ง ใช้ได้กับ Windows 10/11 64 บิต ที่มี WebView2 (Windows 11 มีมาให้แล้ว) เมื่อมีรุ่นใหม่ โปรแกรมจะแจ้งและอัปเดตให้ได้
 
 **Windows เตือนว่าไม่รู้จักผู้เผยแพร่:** โปรแกรมยังไม่มีใบรับรองของ Windows ตรวจได้ว่าไฟล์ตรงกับที่เผยแพร่ โดยเทียบผลของคำสั่งนี้กับ `SHA256SUMS.txt` ของรุ่นนั้น
 
 ```
-certutil -hashfile ruamterm.exe SHA256
+certutil -hashfile devplern.exe SHA256
 ```
 
 ## English
@@ -29,6 +31,6 @@ certutil -hashfile ruamterm.exe SHA256
 - In Thai and English, with Thai text shown correctly in the terminal
 - Collects no statistics. It uses the internet only to look for and download new versions from this page (can be turned off)
 
-**How to use it:** download the single file `ruamterm.exe`, put it in a folder of your choice and open it. There is nothing to install. It needs 64-bit Windows 10 or 11 with WebView2 (part of Windows 11). RuamTerm tells you about new versions and can update itself.
+**How to use it:** download the single file `devplern.exe`, put it in a folder of your choice and open it. There is nothing to install. It needs 64-bit Windows 10 or 11 with WebView2 (part of Windows 11). DevPlern tells you about new versions and can update itself.
 
 **Windows warns about an unknown publisher:** the program has no Windows certificate yet. To check that your file is the published one, compare the result of the command above with `SHA256SUMS.txt` of that version.
