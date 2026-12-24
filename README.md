@@ -12,6 +12,8 @@ A developer workspace for Windows that starts from the terminal and keeps the Co
 - แผงงานรวม terminal ของทุกโฟลเดอร์ ตั้งชื่อได้ ปิดแล้วเปิดใหม่ชื่อและแชท Claude Code ล่าสุดกลับมา
 - รันคำสั่งของโปรเจกต์ (npm, Go, Cargo, .NET, docker compose ฯลฯ) ด้วย Ctrl+Shift+R
 - แจ้งเมื่อคำสั่งนานๆ เสร็จ หรือ Claude Code รอคำตอบ
+- ห้าธีม (ทะเล ลากูน เสจ กลางคืน ชายหาด) หรือเปลี่ยนตามโหมดของ Windows
+- คัดลอกผลลัพธ์ของคำสั่งล่าสุดด้วย Ctrl+Shift+O และเปิด terminal ที่เพิ่งปิดกลับมาด้วย Ctrl+Shift+Z
 - หน้าจอภาษาไทยและอังกฤษ แสดงภาษาไทยใน terminal ได้ถูกต้อง
 - ไม่เก็บสถิติ ต่ออินเทอร์เน็ตเฉพาะตอนเช็กและดาวน์โหลดรุ่นใหม่จากหน้านี้ (ปิดได้)
 
@@ -28,6 +30,8 @@ certutil -hashfile devplern.exe SHA256
 - A task panel with the terminals of every folder. Names, and the last Claude Code chat of each terminal, come back after a restart
 - Run the commands of a project (npm, Go, Cargo, .NET, docker compose and more) with Ctrl+Shift+R
 - Tells you when a long command ends or Claude Code waits for an answer
+- Five themes (Sea, Lagoon, Sage, Night, Shore), or one that follows the mode of Windows
+- Copy the output of the last command with Ctrl+Shift+O, reopen a closed terminal with Ctrl+Shift+Z
 - In Thai and English, with Thai text shown correctly in the terminal
 - Collects no statistics. It uses the internet only to look for and download new versions from this page (can be turned off)
 
