@@ -10,7 +10,7 @@ A developer workspace for Windows that starts from the terminal and keeps the Co
 
 ฟรี ใช้กับ Windows 10 และ 11 / Free, for Windows 10 and 11
 
-![หน้าไฟล์ที่แก้ใน DevPlern: ของเดิมข้างของใหม่ พร้อมคอมเมนต์ที่จะส่งให้ผู้ช่วย](images/devplern-th.png)
+![กระดานงานใน DevPlern: งานที่รอคุณ กำลังทำ ยังไม่เริ่ม และเสร็จแล้ว พร้อมขั้นของแต่ละงาน](images/board-th.png)
 
 ## ไทย
 
@@ -20,6 +20,16 @@ A developer workspace for Windows that starts from the terminal and keeps the Co
 - หน้าภาพรวม (Ctrl+Shift+L) บอกว่า terminal ไหนทำงานอยู่ ไหนว่าง และไหนรอคุณ พิมพ์ถึง Claude Code ได้จากตรงนั้น ถ้ายังทำงานอยู่ข้อความจะต่อคิวให้
 - แจ้งเมื่อคำสั่งนานๆ เสร็จ หรือ Claude Code รอคำตอบ
 
+**สั่งงานผู้ช่วยจากกระดานเดียว** (Ctrl+Shift+L แล้วเลือก "งาน")
+
+- จดงาน เลือกผู้ช่วยที่มีในเครื่อง แล้วสั่งเริ่ม กระดานบอกว่าแต่ละงานอยู่ขั้นไหน ตั้งแต่แผน ลงมือ ตรวจ commit push จนถึงรวม งานที่รอคุณอยู่บนสุด
+- Claude Code รับงานไปทำได้เลย หรือให้เสนอแผนก่อนก็ได้ ส่วน Codex, Gemini และตัวอื่น กดปุ่มเดียวเพื่อวางงานใน terminal
+- แตกงานใหญ่เป็นงานย่อย ผู้ช่วยอ่านโค้ดแล้วเสนอ คุณเลือกและแก้ก่อนลงกระดาน
+- หน้าโปรเจกต์รวมคำสั่งใน CLAUDE.md, AGENTS.md และ GEMINI.md สกิล และสรุปงานที่เก็บเป็นไฟล์ .md
+- DevPlern ไม่ push ไม่รวม และไม่ลบอะไรเอง คุณเป็นคนกดทุกครั้ง
+
+![เลือกงานย่อยที่ผู้ช่วยเสนอ แก้ชื่อและรายละเอียดได้ก่อนเพิ่มลงกระดาน](images/split-th.png)
+
 **ตรวจงานที่ AI เขียนก่อนรวม** (Ctrl+Shift+G)
 
 - คอมเมนต์บนบรรทัดที่แก้ แล้วส่งทั้งหมดให้ Claude Code หรือผู้ช่วยตัวอื่นในข้อความเดียว
@@ -27,6 +37,8 @@ A developer workspace for Windows that starts from the terminal and keeps the Co
 - ย้อนเฉพาะส่วนที่ไม่ชอบ เปลี่ยนใจก็เอากลับมาได้ ถ้าย้อนทั้งไฟล์ ฉบับที่แก้ไว้จะไปอยู่ในถังขยะ
 - แยกงานเป็น branch ในโฟลเดอร์ของตัวเอง (git worktree) ให้ผู้ช่วยหลายตัวทำพร้อมกันโดยไม่ชนกัน แต่ละงานมีพอร์ตของตัวเองในตัวแปร `PORT`
 - ดูงานที่แยกไว้ทั้งงานแล้วรวมกลับ ถ้าแก้ชนกันจะไม่มีอะไรเปลี่ยน หรือเปิดหน้า Pull Request ของ GitHub, GitLab หรือ Bitbucket
+
+![หน้าไฟล์ที่แก้ใน DevPlern: ของเดิมข้างของใหม่ พร้อมคอมเมนต์ที่จะส่งให้ผู้ช่วย](images/devplern-th.png)
 
 **ใช้ทุกวัน**
 
@@ -49,13 +61,23 @@ certutil -hashfile DevPlern-Setup.exe SHA256
 
 ## English
 
-![Changed files in DevPlern: the old beside the new, with a comment to send to an assistant](images/devplern-en.png)
+![The task board of DevPlern: tasks waiting for you, in progress, not started and done, with the steps of each](images/board-en.png)
 
 **Every project in one window**
 
 - A task panel with the terminals of every folder. Names, and the last Claude Code chat of each terminal, come back after a restart
 - An overview (Ctrl+Shift+L) of which terminals are working, which are free and which wait for you. Write to Claude Code from there; while it is busy, your message waits in a queue
 - Tells you when a long command ends or Claude Code waits for an answer
+
+**Hand out work from one board** (Ctrl+Shift+L, then "Tasks")
+
+- Write a task down, pick an assistant you have and start it. The board shows the step each task is on: plan, work, review, commit, push or merge. What waits for you is at the top
+- Claude Code takes a task straight away, or proposes a plan first. For Codex, Gemini and others, one button pastes the task into the terminal
+- Split big work into smaller tasks: an assistant reads the code and proposes them, you choose and change them before they go on the board
+- The project page has the instructions in CLAUDE.md, AGENTS.md and GEMINI.md, the skills, and the summaries of tasks kept as .md files
+- DevPlern never pushes, merges or deletes by itself: you press the button each time
+
+![Choosing the smaller tasks an assistant proposed; names and details can be changed first](images/split-en.png)
 
 **Review what AI wrote before you merge it** (Ctrl+Shift+G)
 
@@ -64,6 +86,8 @@ certutil -hashfile DevPlern-Setup.exe SHA256
 - Undo only the part you do not like, and bring it back if you change your mind. If you undo a whole file, the changed version goes to the Recycle Bin
 - Give each task a branch in a folder of its own (git worktree), so that several assistants can work at once without getting in each other's way. Each task gets a port of its own in the variable `PORT`
 - Look at a separate task as a whole and merge it back. If the changes collide, nothing is touched. Or open the pull request page of GitHub, GitLab or Bitbucket
+
+![Changed files in DevPlern: the old beside the new, with a comment to send to an assistant](images/devplern-en.png)
 
 **Every day**
 
