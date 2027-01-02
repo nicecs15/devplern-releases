@@ -30,6 +30,13 @@ A developer workspace for Windows that starts from the terminal and keeps the Co
 
 ![เลือกงานย่อยที่ผู้ช่วยเสนอ แก้ชื่อและรายละเอียดได้ก่อนเพิ่มลงกระดาน](images/split-th.png)
 
+**เส้นงานใต้ terminal** (ตั้งแต่ 0.8.0)
+
+- บอกว่างานใน terminal ที่เปิดอยู่ถึงขั้นไหน งานจากกระดานใช้ขั้นของงานนั้น โปรเจกต์อื่นดูจาก git ว่าแก้ commit หรือ push แล้วหรือยัง เมื่อถึงตาคุณจะมีปุ่มไปขั้นต่อไป
+- แมว หมา หรือเป็ดวิ่งเมื่อมีอะไรทำงานอยู่ ยกขาเรียกเมื่อรอคุณตอบ ดีใจเมื่อ push ครบ และหลับเมื่อว่าง เลือกตัวหรือปิดได้ในการตั้งค่า > หน้าตา
+
+![เส้นงานสามแบบ: แมววิ่งตอนกำลังทำงาน หมายกขาเรียกตอนรอคำตอบ เป็ดดีใจตอน push ครบแล้ว](images/trail-th.png)
+
 **ตรวจงานที่ AI เขียนก่อนรวม** (Ctrl+Shift+G)
 
 - คอมเมนต์บนบรรทัดที่แก้ แล้วส่งทั้งหมดให้ Claude Code หรือผู้ช่วยตัวอื่นในข้อความเดียว
@@ -78,6 +85,13 @@ certutil -hashfile DevPlern-Setup.exe SHA256
 - DevPlern never pushes, merges or deletes by itself: you press the button each time
 
 ![Choosing the smaller tasks an assistant proposed; names and details can be changed first](images/split-en.png)
+
+**The trail under the terminal** (since 0.8.0)
+
+- Shows how far the work in the open terminal is. A task from the board brings its own steps; any other project is read from git: changed, committed or pushed. When it is your turn, a button takes you to the next step
+- A cat, dog or duck runs while something works, raises a paw when an answer from you is needed, cheers when everything is pushed and sleeps when nothing goes on. Choose one, or none, in Settings > Look
+
+![Three trails: the cat runs while work goes on, the dog raises a paw for an answer, the duck cheers when everything is pushed](images/trail-en.png)
 
 **Review what AI wrote before you merge it** (Ctrl+Shift+G)
 
